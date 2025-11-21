@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHALE PIZAASS - Best Pizza in Karachi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body class="body">
+    <section class="header-section" id="home">
+        <header class="navbar navbar-dark  ">
+            <div class="container-fluid ">
+                <h1 class="header-h1">SHALE PIZZAASS</h1>
+                <img class="logo-img " src="logo1.png" alt="logo"></a>
+                <form class="d-flex">
+                    <input class="search" type="search" placeholder="search">
+                    <button id="sign" class="btn btn-outline-warning" type="button" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+                        Sign Up
+                    </button>
+
+                </form>
+            </div>
+        </header>
+    </section>
+    <section class="nav-section ">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid" id="nav-container">
+                <a class="nav-item" id="phone" href="tel:12345678910">
+                    <i class="bi bi-telephone-forward-fill"></i> 123-456-789-10
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center " id="navbarNav">
+                    <ul class="navbar-nav d-flex justify-content-center gap-3">
+                        <li class="nav-item"><a class="nav-link text-light" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#franchise">Franchise</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#location">Location</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#feedback">Feedback</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="#contact">Contact Us</a></li>
+                    </ul>
+
+                </div>
+                <div class="cart-top" onclick="toggleCart()">
+                    <div class="cart-icon" onclick="toggleCart()">
+                        <div class="c-t" id="cartCount">0</div>
+                        <i class="bi bi-bag-fill"></i>
+                    </div>
+
+                </div>
+                <a href="Menu.jpg" class="btn-download" id="menu-download" download="Restaurant_Menu.jpg">
+                    <i class="bi bi-download"></i><span> Download Menu </span>
+                </a>
+
+            </div>
+        </nav>
+    </section>
+
+    <section class="video-section" id="home">
+        <video class="hero-video img-fluid rounded mb-3" src="Pizzaass.mp4" autoplay muted loop></video>
+    </section>
+
+
+
+    <div class="menu-nav">
+        <a href="#pizzas" id="menu-1" class="btn btn-outline-warning">Pizzas</a>
+        <a href="#garlic-breads" id="menu-2" class="btn btn-outline-warning">Garlic Breads</a>
+        <a href="#sandwiches" id="menu-3" class="btn btn-outline-warning">Pizza Sandwiches</a>
+        <a href="#desserts" id="menu-4" class="btn btn-outline-warning">Desserts</a>
+        <a href="#beverages" id="menu-5" class="btn btn-outline-warning">Beverages</a>
+    </div>
+
+    <div class="menu-search-container">
+        <div class="menu-search">
+            <input type="search" class="food-search" id="foodSearch" placeholder="Search Pizzas...">
+            <button class="search-btn" type="button" id="searchButton"><i class="bi bi-search"></i></button>
+        </div>
+        <div class="search-suggestions" id="searchSuggestions"></div>
+    </div>
+
+
+
+
+    <section class="menu-section" id="menu">
+        <h1 class="menu-h1" id="pizzas">Pizzas</h1>
+        <div class="card-container">
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza1.jpg">
+                <img src="pizza1.jpg" alt="Chicken & Tomato Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 5%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chicken & Tomato Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,499 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza2.jpg">
+                <img src="pizza2.jpg" alt="Spicy Chicken Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 15%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Spicy Chicken Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,599 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza3.jpg">
+                <img src="pizza3.jpg" alt="Veggie Supreme Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">medium Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,399 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza4.jpg">
+                <img src="pizza4.jpg" alt="Veggie Supreme Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Veggie Supreme Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,399 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza5.jpg">
+                <img src="pizza5.jpg" alt="Chatpata Chicken Melt" />
+                <div class="card-info">
+                    <span class="tag save">Save 1%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chatpata Chicken Melt</h3>
+                    <p class="price"><strong>Rs</strong> 1,299 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza6.jpg">
+                <img src="pizza6.jpg" alt="Masala Malai Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 13%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Masala Malai Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,199</p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza7.jpg">
+                <img src="pizza7.jpg" alt="Desi Tandoori Special" />
+                <div class="card-info">
+                    <span class="tag save">Save 19%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Desi Tandoori Special</h3>
+                    <p class="price"><strong>Rs</strong> 1,699 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="pizza" data-name="Large Pizza" data-price="1111"
+                data-image="pizza8.jpg">
+                <img src="pizza8.jpg" alt="Spicy Bihari Bites Pizza" />
+                <div class="card-info">
+                    <span class="tag save">Save 4%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Spicy Bihari Bites Pizza</h3>
+                    <p class="price"><strong>Rs</strong> 1,249 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#pizzaModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+        </div>
+
+        <h1 class="menu-h1" id="garlic-breads">Garlic Breads</h1>
+        <div class="card-container">
+            <div class="menu-card" data-category="garlic" data-name="Plain Garlic Butter" data-price="1111"
+                data-image="https://media.istockphoto.com/id/1181825870/photo/garlic-bread-on-rustic-wooden-table-copy-space.jpg?s=612x612&w=0&k=20&c=kcnuqFmFjwzpo4W74fIbqUYRLkGJcob2R3-3Qj7wzPg=">
+                <img src="https://media.istockphoto.com/id/1181825870/photo/garlic-bread-on-rustic-wooden-table-copy-space.jpg?s=612x612&w=0&k=20&c=kcnuqFmFjwzpo4W74fIbqUYRLkGJcob2R3-3Qj7wzPg="
+                    alt="Plain Garlic Butter" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Plain Garlic Butter</h3>
+                    <p class="price"><strong>Rs</strong> 1111 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="garlic" data-name="Herb Garlic Bread" data-price="399"
+                data-image="https://media.istockphoto.com/id/1181825868/photo/garlic-bread-on-rustic-wooden-table.jpg?s=612x612&w=0&k=20&c=LA7XNVat1NtTxmdGc6Tf6A54QU2Ua5L0-8t7rG3wo9E=">
+                <img src="https://media.istockphoto.com/id/1181825868/photo/garlic-bread-on-rustic-wooden-table.jpg?s=612x612&w=0&k=20&c=LA7XNVat1NtTxmdGc6Tf6A54QU2Ua5L0-8t7rG3wo9E="
+                    alt="Herb Garlic Bread" />
+                <div class="card-info">
+                    <span class="tag save">Save 20%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Herb Garlic Bread</h3>
+                    <p class="price"><strong>Rs</strong> 399</p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="garlic" data-name="Cheese Garlic Bread" data-price="299"
+                data-image="https://media.istockphoto.com/id/2190649633/photo/tasty-toasts-with-garlic-homemade-products-appetizer.jpg?s=612x612&w=0&k=20&c=v_XOq1bL5P-WMs90rB5F8nf1uTITYYB84npMpTUfw-s=">
+                <img src="https://media.istockphoto.com/id/2190649633/photo/tasty-toasts-with-garlic-homemade-products-appetizer.jpg?s=612x612&w=0&k=20&c=v_XOq1bL5P-WMs90rB5F8nf1uTITYYB84npMpTUfw-s="
+                    alt="Cheese Garlic Bread" />
+                <div class="card-info">
+                    <span class="tag save">Save 33%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Cheese Garlic Bread</h3>
+                    <p class="price"><strong>Rs</strong> 299</p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="garlic" data-name="Golden Garlic Slices" data-price="999"
+                data-image="https://media.istockphoto.com/id/1181825866/photo/garlic-bread-on-rustic-wooden-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=KO_SSyJgMMDvR4uOmAxDpS0Kflhtg92yUYk4LYgIRd8=">
+                <img src="https://media.istockphoto.com/id/1181825866/photo/garlic-bread-on-rustic-wooden-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=KO_SSyJgMMDvR4uOmAxDpS0Kflhtg92yUYk4LYgIRd8="
+                    alt="Golden Garlic Slices" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Golden Garlic Slices</h3>
+                    <p class="price"><strong>Rs</strong> 999 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="garlic" data-name="Plain Garlic Butter" data-price="1111"
+                data-image="garlic4.jpg">
+                <img src="garlic4.jpg" alt="Plain Garlic Butter" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Lehsuni Bread Bites</h3>
+                    <p class="price"><strong>Rs</strong> 299 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="garlic" data-name="Plain Garlic Butter" data-price="1111"
+                data-image="garlic5.jpg">
+                <img src="garlic5.jpg" alt="Plain Garlic Butter" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chatpati Garlic Toast</h3>
+                    <p class="price"><strong>Rs</strong> 349 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="garlic" data-name="Plain Garlic Butter" data-price="1111"
+                data-image="garlic6.jpg">
+                <img src="garlic6.jpg" alt="Plain Garlic Butter" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Masala Garlic Bread</h3>
+                    <p class="price"><strong>Rs</strong> 399 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#garlicModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+        </div>
+
+        <h1 class="menu-h1" id="sandwiches">Pizza Sandwiches</h1>
+        <div class="card-container">
+            <div class="menu-card" data-category="sandwich" data-name="Pizza Toast" data-price="1111"
+                data-image="https://media.istockphoto.com/id/2158868615/photo/crispy-air-fried-garlic-bread-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=YInAtKyeyzKVVg6shq6EN9aQFwDlXAC4lHoEQ4BjaVI=">
+                <img src="https://media.istockphoto.com/id/2158868615/photo/crispy-air-fried-garlic-bread-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=YInAtKyeyzKVVg6shq6EN9aQFwDlXAC4lHoEQ4BjaVI="
+                    alt="Pizza Toast" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Pizza Toast</h3>
+                    <p class="price"><strong>Rs</strong> 1111 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="sandwich" data-name="Pepperoni Pizza Toast" data-price="399"
+                data-image="https://media.istockphoto.com/id/2038391870/photo/crispy-air-fried-pepperoni-pizza-toastie.jpg?s=612x612&w=0&k=20&c=K2QCRf8bJqvUDwBkjxSNaBtWJwIkRGvAz5vTL6hadfg=">
+                <img src="https://media.istockphoto.com/id/2038391870/photo/crispy-air-fried-pepperoni-pizza-toastie.jpg?s=612x612&w=0&k=20&c=K2QCRf8bJqvUDwBkjxSNaBtWJwIkRGvAz5vTL6hadfg="
+                    alt="Pepperoni Pizza Toast" />
+                <div class="card-info">
+                    <span class="tag save">Save 20%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Pepperoni Pizza Toast</h3>
+                    <p class="price"><strong>Rs</strong> 399</p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="sandwich" data-name="Pizza Grilled Cheese" data-price="299"
+                data-image="https://media.istockphoto.com/id/2081537054/photo/crispy-air-fried-pepperoni-pizza-toastie.jpg?s=612x612&w=0&k=20&c=603Yc8bnyh8xy92wbDZdTYYcHScfRaeK_SuRtGFnRn4=">
+                <img src="https://media.istockphoto.com/id/2081537054/photo/crispy-air-fried-pepperoni-pizza-toastie.jpg?s=612x612&w=0&k=20&c=603Yc8bnyh8xy92wbDZdTYYcHScfRaeK_SuRtGFnRn4="
+                    alt="Pizza Grilled Cheese" />
+                <div class="card-info">
+                    <span class="tag save">Save 33%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Pizza Grilled Cheese</h3>
+                    <p class="price"><strong>Rs</strong> 299 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="sandwich" data-name="Triple-Layer Pizza Melt" data-price="999"
+                data-image="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s=">
+                <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                    alt="Triple-Layer Pizza Melt" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Triple-Layer Pizza Melt</h3>
+                    <p class="price"><strong>Rs</strong> 999 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="sandwich" data-name="Triple-Layer Pizza Melt" data-price="999"
+                data-image="sandwich4.jpg">
+                <img src="sandwich4.jpg" alt="Masala Loaded sandwich" />
+                <div class="card-info">
+                    <span class="tag save">Save 7%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Masala Loaded sandwich</h3>
+                    <p class="price"><strong>Rs</strong> 549 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="sandwich" data-name="Triple-Layer Pizza Melt" data-price="999"
+                data-image="sandwich55.jpg">
+                <img src="sandwich55.jpg" alt="Spicy Fusion Club Sandwich" />
+                <div class="card-info">
+                    <span class="tag save">Save 13%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Spicy Fusion Club Sandwich</h3>
+                    <p class="price"><strong>Rs</strong> 349 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#sandwichModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+        </div>
+
+        <h1 class="menu-h1" id="desserts">Desserts</h1>
+        <div class="card-container">
+            <div class="menu-card" data-category="dessert" data-name="Chocolate Cheesecake" data-price="1111"
+                data-image="https://media.istockphoto.com/id/2192996887/photo/individual-chocolate-mousse-hazelnut-fudge-cake.jpg?s=612x612&w=0&k=20&c=LsRqBAzYPLrhsTLyeacTmFKkxWazmCHqcc-TNBVAC7s=">
+                <img src="https://media.istockphoto.com/id/2192996887/photo/individual-chocolate-mousse-hazelnut-fudge-cake.jpg?s=612x612&w=0&k=20&c=LsRqBAzYPLrhsTLyeacTmFKkxWazmCHqcc-TNBVAC7s="
+                    alt="Chocolate Cheesecake" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chocolate Cheesecake</h3>
+                    <p class="price"><strong>Rs</strong> 2,000 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#dessertModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="dessert" data-name="Chocolate Layer Cake" data-price="399"
+                data-image="https://media.istockphoto.com/id/628287162/photo/delicious-homemade-chocolate-cake.jpg?s=612x612&w=0&k=20&c=volcOVBJbtlgZriXi4rud-fKp6MZ4D_0P6Po80Tft78=">
+                <img src="https://media.istockphoto.com/id/628287162/photo/delicious-homemade-chocolate-cake.jpg?s=612x612&w=0&k=20&c=volcOVBJbtlgZriXi4rud-fKp6MZ4D_0P6Po80Tft78="
+                    alt="Chocolate Layer Cake" />
+                <div class="card-info">
+                    <span class="tag save">Save 20%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chocolate Layer Cake</h3>
+                    <p class="price"><strong>Rs</strong> 399 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#dessertModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="dessert" data-name="Chocolate Nut Cake" data-price="299"
+                data-image="https://media.istockphoto.com/id/518734386/photo/sweet-chocolate-cake-topping-with-chocolate-and-almond-nut.jpg?s=612x612&w=0&k=20&c=PTzUxSlTJ1_LCyuf3eM93oLqhA3c0otMmd2iH1j7X8s=">
+                <img src="https://media.istockphoto.com/id/518734386/photo/sweet-chocolate-cake-topping-with-chocolate-and-almond-nut.jpg?s=612x612&w=0&k=20&c=PTzUxSlTJ1_LCyuf3eM93oLqhA3c0otMmd2iH1j7X8s="
+                    alt="Chocolate Nut Cake" />
+                <div class="card-info">
+                    <span class="tag save">Save 33%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chocolate Nut Cake</h3>
+                    <p class="price"><strong>Rs</strong> 299 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#dessertModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="dessert" data-name="Apple Pie Slice" data-price="999"
+                data-image="https://media.istockphoto.com/id/1495204729/photo/concept-of-tasty-food-with-apple-pie-on-textured-table.jpg?s=612x612&w=0&k=20&c=mJT1YNriC7beUt23XTztZ35cbmQg7E07TfL0gBufAko=">
+                <img src="https://media.istockphoto.com/id/1495204729/photo/concept-of-tasty-food-with-apple-pie-on-textured-table.jpg?s=612x612&w=0&k=20&c=mJT1YNriC7beUt23XTztZ35cbmQg7E07TfL0gBufAko="
+                    alt="Apple Pie Slice" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Apple Pie Slice</h3>
+                    <p class="price"><strong>Rs</strong> 1,330 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#dessertModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+            <div class="menu-card" data-category="dessert" data-name="Apple Pie Slice" data-price="999"
+                data-image="dessert4.jpg">
+                <img src="dessert4.jpg" alt="Chocolate Lava Slice" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Chocolate Lava Slice</h3>
+                    <p class="price"><strong>Rs</strong> 1,930 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#dessertModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+        </div>
+
+        <h1 class="menu-h1" id="beverages">Beverages</h1>
+        <div class="card-container">
+            <div class="menu-card" data-category="beverage" data-name="Lime Ice Drink" data-price="1111"
+                data-image="https://media.istockphoto.com/id/697705870/photo/sweet-and-refreshing-drink-caipirinha-cocktail.jpg?s=612x612&w=0&k=20&c=j-ohq1vO18h1noAWlBIJgkHglZdj4uS8ezliA1X-ks4=">
+                <img src="https://media.istockphoto.com/id/697705870/photo/sweet-and-refreshing-drink-caipirinha-cocktail.jpg?s=612x612&w=0&k=20&c=j-ohq1vO18h1noAWlBIJgkHglZdj4uS8ezliA1X-ks4="
+                    alt="Lime Ice Drink" />
+                <div class="card-info">
+                    <span class="tag save">Save 35%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Lime Ice Drink</h3>
+                    <p class="price"><strong>Rs</strong> 250 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#beverageModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="beverage" data-name="Grapefruit Drink" data-price="399"
+                data-image="https://media.istockphoto.com/id/1824340185/photo/paloma-cocktail.jpg?s=612x612&w=0&k=20&c=NROAfhRkvX-66ZnHF6m5j7aI_Zp-a6z_POlA-FffDgs=">
+                <img src="https://media.istockphoto.com/id/1824340185/photo/paloma-cocktail.jpg?s=612x612&w=0&k=20&c=NROAfhRkvX-66ZnHF6m5j7aI_Zp-a6z_POlA-FffDgs="
+                    alt="Grapefruit Drink" />
+                <div class="card-info">
+                    <span class="tag save">Save 20%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Grapefruit Drink</h3>
+                    <p class="price"><strong>Rs</strong> 100</p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#beverageModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="beverage" data-name="Orange Drink" data-price="299"
+                data-image="https://media.istockphoto.com/id/1221846601/photo/old-fashioned-cocktail-with-blood-oranges-and-thyme-on-the-rustic-background.jpg?s=612x612&w=0&k=20&c=SCYmVspkpMOIVKozA4xBset-4GxBK5ZMm-pNaSG-0qU=">
+                <img src="https://media.istockphoto.com/id/1221846601/photo/old-fashioned-cocktail-with-blood-oranges-and-thyme-on-the-rustic-background.jpg?s=612x612&w=0&k=20&c=SCYmVspkpMOIVKozA4xBset-4GxBK5ZMm-pNaSG-0qU="
+                    alt="Orange Drink" />
+                <div class="card-info">
+                    <span class="tag save">Save 33%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Orange Drink</h3>
+                    <p class="price"><strong>Rs</strong> 120 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#beverageModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+
+            <div class="menu-card" data-category="beverage" data-name="Passion Fruit Drink" data-price="999"
+                data-image="https://media.istockphoto.com/id/1608041325/photo/refreshing-passion-fruit-drink-with-mint-and-vodka.jpg?s=612x612&w=0&k=20&c=ifVfAKD-K38K1VellImMXLdeXAYEy2MOWyumwKyTU_4=">
+                <img src="https://media.istockphoto.com/id/1608041325/photo/refreshing-passion-fruit-drink-with-mint-and-vodka.jpg?s=612x612&w=0&k=20&c=ifVfAKD-K38K1VellImMXLdeXAYEy2MOWyumwKyTU_4="
+                    alt="Passion Fruit Drink" />
+                <div class="card-info">
+                    <span class="tag save">Save 17%</span>
+                    <span class="tag new">New!</span>
+                    <h3 class="menu-h3">Passion Fruit Drink</h3>
+                    <p class="price"><strong>Rs</strong> 350 </p>
+                </div>
+                <button class="add-btn" data-bs-toggle="modal" data-bs-target="#beverageModal" aria-label="Add to cart">
+                    <span class="cart-icon">🛒</span></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallerys" id="gallery">
+        <div class="container">
+            <h1 class="gallery-h1">Shale Pizza Gallery</h1>
+            <div class="gallery">
+                <img src="https://justsaying.asia/wp-content/uploads/2019/10/Pizza-Hut_PLQ-Outlet-4.jpeg" alt="">
+                <img src="https://i.pinimg.com/736x/88/83/4f/88834f412a207383c84e24ffaaa9b76f.jpg" alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThkzxY0syrVo7YHDZRbSplTKM6__TM50-nUA&s"
+                    alt="">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaOKWlq_8OmSSkTTeG4LAB3hBDBWDwNUyoQg&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7PO3PuFdvSL5VX_EdD3gWrsTqAtksw6P6ww&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo3EfwVoGJO_F2_agdtGgNnHJ5T5Z4yzvB5A&s"
+                    alt="">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiPdN3fBDcnFxfeWODpBQ-gqHvkdvvIUwIXw&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3uno1Uihru4SoeqVn9CaIC-_gdjnrLDbIjg&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzEjFjVgMVYGjodP7t5TFiddYlNPkR7e2cEA&s"
+                    alt="">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9oACn2P2QxoqObSF1CBC8Bey5z_qKpDAww&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqeLXbg29hvLe1IPprBBYCQqVjK5LVVtLq7w&s"
+                    alt="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvijLk8AA8L5BwYGwiasV1B-_EtEmOAyRbbw&s"
+                    alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="franchise-info" id="franchise">
+        <h1 class="franchise-h1"> Our Franchise Information</h1>
+        <div class="franchise-container">
+            <div class="main-content col-md-6">
+                <h2 class="franchise-h2">ABOUT US</h2>
+                <p>
+                    Shale Pizza was first opened by four brothers Moiz and Ayan and Sarim and Waqar with their friends
+                    Pasha and
+                    Faisal in Karachi, Pakistan in 2025.
+                    These four men created an innovative, high quality, engaging, informal eating experience in a
+                    friendly
+                    neighborhood restaurant.
+                    Shale Pizza became a popular place for families and the college crowd, offering a warm and welcoming
+                    environment.
+                </p>
+                <p>
+                    After its success, Shale Pizza grew rapidly — opening its second branch in 2023, and by 2025, the
+                    brand had
+                    expanded to four major locations across Karachi.
+                </p>
+                <p>
+                    At Shale Pizza, we are committed to providing fast, friendly service, great food, and beverages.
+                    Using our fresh, healthy dough recipe, each pizza is freshly prepared, baked in a woodfire oven, and
+                    served
+                    hot and delicious.
+                </p>
+                <p>
+                    Over time, Shale Pizza has supported local suppliers and contributed significantly to the food
+                    industry in
+                    Karachi by maintaining international quality standards.
+                </p>
+            </div>
+            <div class="col-md-6" id="shop-pic ">
+                <img class="img-franchise" src="shoppic.png" alt="">
+            </div>
+
+            <div class="sidebar">
+                <div class="contact">
+                    <h3 id="contact-h3">Get In Touch:</h3>
+                    <p id="c1"><strong>Phone:</strong> +34 9 368 7050<br>
+                        <strong>Email:</strong> Shale@pizza.com <br>
+                        <strong>Location:</strong> 1 Floor Aptech North Karachi
+                    </p>
+                </div>
+
+                <div class="location">
+                    <h3 id="contact-h3">Store Location:</h3>
+                    <p id="c2">Suite #202, 2nd Floor,<br>
+                        Progressive Centre,<br>
+                        Main Shahrah-e-Faisal,<br>
+                        Karachi, Pakistan</p>
+                </div>
+
+                <div class="timings">
+                    <h3 id="contact-h3">Timings:</h3>
+                    <ul>
+                        <li>Tuesday: 10:00 – 21:00</li>
+                        <li>Wednesday: 10:00 – 21:00</li>
+                        <li>Thursday: 10:00 – 21:00</li>
+                        <li>Friday: 10:00 – 21:00</li>
+                        <li>Saturday: 12:00 – 19:00</li>
+                        <li>Sunday / Monday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-section" id="location">
+        <h1>OUR LOCATIONS</h1>
+        <div class="container-l">
+            <div class="branch-info">
+                <div id="branch1" class="branch active">
+
+                    <div class="des" style="display: flex;">
+
+                        <div class="discription">
+                            <h2>Main North Karachi Branch</h2>
+
+                            <img src="pizza north.webp" alt="North Karachi Branch">
+
+                            <p>Block B North Nazimabad Town, Karachi</p>
+                            <p>Phone: 123-345-456-09</p>
+                        </div>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.1386682966577!2d67.03357749822497!3d24.927345559189895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f002410086b%3A0xd3e6c2a8af05394c!2sshale%20pizza!5e0!3m2!1sen!2s!4v1763294008856!5m2!1sen!2s"
+                                width="450" height="400" style="border:0;border-radius: 15px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="branch2" class="branch">
+                    <div class="des" style="display: flex;">
+
+                        <div class="discription">
+                            <h2>Naya Nazimabad Karachi Branch</h2>
+
+                            <img src="pizza naya.jpg" alt="North Karachi Branch">
+
+                            <p>sector f Naya Nazimabad Town, Karachi</p>
+                            <p>Phone: 353-345-496-09</p>
+                        </div>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14471.02612463697!2d67.04087018966673!3d24.94036275173665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33fc96e758407%3A0xdda251449d4d26a9!2zVGhlIFBpenphIE1hc3RlciAtINiv24wg2b7bjNiy2Kcg2YXYp9iz2bnYsQ!5e0!3m2!1sen!2s!4v1763294449433!5m2!1sen!2s"
+                                width="450" height="400" style="border:0;border-radius: 15px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="branch3" class="branch">
+                    <div class="des" style="display: flex;">
+
+                        <div class="discription">
+                            <h2>Defence Karachi Branch</h2>
+
+                            <img src="pizza defence.jpg" alt="North Karachi Branch">
+
+                            <p>abc road DHA Defence Karachi</p>
+                            <p>Phone: 993-345-466-09</p>
+                        </div>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57948.93688682376!2d66.96503472167967!3d24.802008200000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33df12faf5f99%3A0xfa26cfeb9c35dbbe!2sPizza%20Bistro-%20DHA!5e0!3m2!1sen!2s!4v1763294673047!5m2!1sen!2s"
+                                width="100%" height="350" style="border-radius: 15px;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="branch4" class="branch">
+                    <div class="des" style="display: flex;">
+
+                        <div class="discription">
+                            <h2>Sadder Karachi Branch</h2>
+
+                            <img src="pizza saddar.webp" alt="North Karachi Branch">
+
+                            <p>gali no 32 mk shop Sadder Karachi</p>
+                            <p>Phone: 623-345-496-09</p>
+                        </div>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7239.975966800367!2d67.01168977770998!3d24.864260000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f5ad62e5b1b%3A0xb45d1c6d46dc62f4!2sPizza%20Point%20Saddar!5e0!3m2!1sen!2s!4v1763294520175!5m2!1sen!2s"
+                                width="100%" height="450" style="border:0;border-radius: 15px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="branch5" class="branch">
+                    <div class="des" style="display: flex;">
+
+                         <div class="discription">
+                            <h2>Surjani Town  Karachi Branch</h2>
+
+                            <img src="pizza north.webp" alt="North Karachi Branch">
+
+                            <p>near milk shop Surjani Town  Karachi</p>
+                            <p>Phone: 223-666-456-09</p>
+                        </div>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3447.6994993701533!2d71.43209957436426!3d30.217123010370702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b336d2c84ab75%3A0xb2ca040fbf841550!2sShale%20Pizza-2!5e0!3m2!1sen!2s!4v1763294223217!5m2!1sen!2s"
+                                width="450" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                style="border-radius: 10px; margin-left: 5rem;"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="buttons">
+                <button class="active" onclick="showBranch(1)">North Karachi Branch</button>
+                <button onclick="showBranch(2)">Naya Nazimabad Branch</button>
+                <button onclick="showBranch(3)">Defence Branch</button>
+                <button onclick="showBranch(4)">Saddar Branch</button>
+                <button onclick="showBranch(5)">Surjani Branch</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="feedback">
+        <h1 class="feedback-h1">OUR FEEDBACK</h1>
+
+        <div class="contact-form">
+            <form id="feedbackForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Pizza">Pizza</option>
+                    <option value="Dessert">Garlic Breads</option>
+                    <option value="Sandwich">pizza Sandwich</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Dessert">Beverages</option>
+                </select>
+                <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+                <button type="submit">Enter Feedback </button>
+            </form>
+        </div>
+
+        <h2 class="review-h2">OUR REVIEW</h2>
+        <div class="feedback-card-container" id="feedbackCards">
+            <div class="feedback-card col-md-3">
+                <img src="sarim.jpg" class="profile-pic" alt="Customer">
+                <h2 class="feedback-h2">Syed shah sarim </h2>
+                <h3 class="feedback-h3">Pizza Review</h3>
+                <p class="feedback-p">"The pizza was amazing! Crispy crust, cheesy topping and full of flavor. Highly
+                    recommend!"
+                </p>
+            </div>
+
+            <div class="feedback-card col-md-3">
+                <img src="ayan.jpg" class="profile-pic" alt="Customer">
+                <h2 class="feedback-h2">Ayan salman</h2>
+                <h3 class="feedback-h3">Sandwich Review</h3>
+                <p class="feedback-p">"Fresh ingredients and great taste! The sandwich was perfectly made and
+                    delicious."</p>
+            </div>
+
+            <div class="feedback-card col-md-3 ">
+                <img src="waqar.jpg" class="profile-pic" alt="Customer">
+                <h2 class="feedback-h2">Waqar Ahmed</h2>
+                <h3 class="feedback-h3">Dessert Review</h3>
+                <p class="feedback-p">"Best dessert ever! Sweet, creamy, and absolutely delightful. Will order again!"
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="contact-us" id="contact">
+        <h1 class="location-h1">CONTACT US</h1>
+        <div class="container">
+            <div class="row" id="contact-row">
+
+
+                <div class="col-12 col-md-6 mt-5">
+                    <form id="contact-form" class="form" action="#" method="post">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" name="email" placeholder="Enter your email"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="number" class="form-control" name="subject" placeholder="Enter your phone"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" name="message" rows="5" placeholder="Enter your message"
+                                required></textarea>
+                        </div>
+                       <button id="contact-btn" class="btn btn-warning w-50" type="submit">Send</button>
+                    </form>
+                </div>
+
+
+
+
+
+                <div class="col-12 col-md-6 mt-5 d-flex justify-content-center">
+                    <div class="map-cont">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.5340499917047!2d67.06268877510834!3d24.981962940385465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb340e584b891c3%3A0x29b2cbc198ba2dbd!2sAptech%20Computer%20Education%20North%20Karachi%20Center!5e0!3m2!1sen!2s!4v1758119935377!5m2!1sen!2s"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+<div id="customAlert" class="custom-alert">
+  <div class="custom-alert-content">
+    <p>Your message has been sent!</p>
+    <button id="closeAlert" class="btn btn-outline-warning">OK</button>
+  </div>
+</div>
+
+
+
+    <div class="modal fade" id="garlicModal" tabindex="-1">
+        <div id="modal-card" class="modal-dialog modal-lg bg-dark modal-dialog-centered ">
+            <div id="card-modal-content" class="modal-content position-relative bg-dark ">
+                <button type="button" class="btn-close position-absolute  end-0 m-2 bg-light" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-5 position-relative">
+                        <span class="discount-badge">35% OFF</span>
+                        <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                            alt="Pizza" class="pizza-img">
+                    </div>
+                    <div class="col-md-5 p-4">
+                        <h4 class="fw-bold mb-3"></h4>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="100"
+                                    id="garlic-butter">
+                                <label for="garlic-butter">Garlic Butter</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 100</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="120"
+                                    id="cheese-gb">
+                                <label for="cheese-gb">Cheese</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price2">Rs. 120</span>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <label class="fw-bold mb-1">Special Instructions</label>
+                            <textarea class="form-control text-warning bg-light mb-3" rows="3" maxlength="500"
+                                placeholder="Please enter instructions about this item"></textarea>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="qty-btn" id="minus">−</button>
+                                <span id="qty" class="fw-bold fs-5">1</span>
+                                <button class="qty-btn" id="plus">+</button>
+                            </div>
+                            <div class="total-price" id="total"></div>
+                        </div>
+                        <button class="add-to-cart mt-5" id="addToCart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="dessertModal" tabindex="-1">
+        <div id="modal-card" class="modal-dialog modal-lg bg-dark modal-dialog-centered ">
+            <div id="card-modal-content" class="modal-content position-relative bg-dark ">
+                <button type="button" class="btn-close position-absolute  end-0 m-2 bg-light" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-5 position-relative">
+                        <span class="discount-badge">25% OFF</span>
+                        <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                            alt="Pizza" class="pizza-img">
+                    </div>
+                    <div class="col-md-5 p-4">
+                        <h4 class="fw-bold mb-3"></h4>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="200"
+                                    id="chocolate-syrup">
+                                <label for="chocolate-syrup">Chocolate Syrup</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 200</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="150" id="nuts">
+                                <label for="nuts">Nuts</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 150</span>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <label class="fw-bold mb-1">Special Instructions</label>
+                            <textarea class="form-control text-warning bg-light mb-3" rows="3" maxlength="500"
+                                placeholder="Please enter instructions about this item"></textarea>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="qty-btn" id="minus">−</button>
+                                <span id="qty" class="fw-bold fs-5">1</span>
+                                <button class="qty-btn" id="plus">+</button>
+                            </div>
+                            <div class="total-price" id="total"></div>
+                        </div>
+                        <button class="add-to-cart mt-5" id="addToCart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="sandwichModal" tabindex="-1">
+        <div id="modal-card" class="modal-dialog modal-lg bg-dark modal-dialog-centered ">
+            <div id="card-modal-content" class="modal-content position-relative bg-dark ">
+                <button type="button" class="btn-close position-absolute  end-0 m-2 bg-light" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-5 position-relative">
+                        <span class="discount-badge">25% OFF</span>
+                        <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                            alt="Pizza" class="pizza-img">
+                    </div>
+                    <div class="col-md-5 p-4">
+                        <h4 class="fw-bold mb-3"></h4>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="80"
+                                    id="lettuce">
+                                <label for="lettuce">Lettuce</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 80</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="100"
+                                    id="tomato">
+                                <label for="tomato">Tomato</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 100</span>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <label class="fw-bold mb-1">Special Instructions</label>
+                            <textarea class="form-control text-warning bg-light mb-3" rows="3" maxlength="500"
+                                placeholder="Please enter instructions about this item"></textarea>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="qty-btn" id="minus">−</button>
+                                <span id="qty" class="fw-bold fs-5">1</span>
+                                <button class="qty-btn" id="plus">+</button>
+                            </div>
+                            <div class="total-price" id="total"></div>
+                        </div>
+                        <button class="add-to-cart mt-5" id="addToCart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="beverageModal" tabindex="-1">
+        <div id="modal-card" class="modal-dialog modal-lg bg-dark modal-dialog-centered ">
+            <div id="card-modal-content" class="modal-content position-relative bg-dark ">
+                <button type="button" class="btn-close position-absolute  end-0 m-2 bg-light" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-5 position-relative">
+                        <span class="discount-badge">25% OFF</span>
+                        <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                            alt="Pizza" class="pizza-img">
+                    </div>
+                    <div class="col-md-5 p-4">
+                        <h4 class="fw-bold mb-3"></h4>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="50"
+                                    id="extra-ice">
+                                <label for="extra-ice">Extra Ice</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 50</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="70"
+                                    id="whipped-cream">
+                                <label for="whipped-cream">Whipped Cream</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 70</span>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <label class="fw-bold mb-1">Special Instructions</label>
+                            <textarea class="form-control text-warning bg-light mb-3" rows="3" maxlength="500"
+                                placeholder="Please enter instructions about this item"></textarea>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="qty-btn" id="minus">−</button>
+                                <span id="qty" class="fw-bold fs-5">1</span>
+                                <button class="qty-btn" id="plus">+</button>
+                            </div>
+                            <div class="total-price" id="total"></div>
+                        </div>
+                        <button class="add-to-cart mt-5" id="addToCart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="pizzaModal" tabindex="-1">
+        <div id="modal-card" class="modal-dialog modal-lg bg-dark modal-dialog-centered ">
+            <div id="card-modal-content" class="modal-content position-relative bg-dark ">
+                <button type="button" class="btn-close position-absolute  end-0 m-2 bg-light" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-5 position-relative">
+                        <span class="discount-badge">25% OFF</span>
+                        <img src="https://media.istockphoto.com/id/2204328398/photo/the-trendy-mini-baked-grilled-cheese-and-ham-sandwiches-with-ketchup.jpg?s=612x612&w=0&k=20&c=PgIcb2fLmqAtA_aErVMQMtYCjvL2MI93kvh3koJx28s="
+                            alt="Pizza" class="pizza-img">
+                    </div>
+                    <div class="col-md-5 p-4">
+                        <h4 class="fw-bold mb-3"></h4>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="150"
+                                    id="cheese">
+                                <label for="cheese">Cheese Topping</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price1">Rs. 150</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="150"
+                                    id="pepperoni">
+                                <label for="pepperoni">Pepperoni Topping</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price2">Rs. 150</span>
+                        </div>
+                        <div class="topping-row">
+                            <div>
+                                <input type="checkbox" class="form-check-input me-2 topping" data-price="150" id="beef">
+                                <label for="beef">Beef Topping</label>
+                            </div>
+                            <button class="topping-btn">Add</button>
+                            <span class="price3">Rs. 150</span>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <label class="fw-bold mb-1">Special Instructions</label>
+                            <textarea class="form-control text-warning bg-light mb-3" rows="3" maxlength="500"
+                                placeholder="Please enter instructions about this item"></textarea>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="qty-btn" id="minus">−</button>
+                                <span id="qty" class="fw-bold fs-5">1</span>
+                                <button class="qty-btn" id="plus">+</button>
+                            </div>
+                            <div class="total-price" id="total"></div>
+                        </div>
+                        <button class="add-to-cart mt-5" id="addToCart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="cartToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body">
+                    ✅ Your Food has been added to cart!
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div id="imageContainer">
+
+        <div class="img-wrapper">
+            <button class="close-btn" onclick="closeImage()">X</button>
+            <img src="Dark Green Pizza Photo Food Instagram Post.png" alt="Modal Image">
+        </div>
+    </div>
+
+
+    <div class="modal fade rounded" id="subscribeModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered rounded ">
+            <div class="modal-content text-center p-4 subscribe-modal rounded">
+                <button type="button" class="btn-close position-absolute end-0 m-2" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+                <h5 class="fw-bold mb-3">Subscription Successful!</h5>
+                <p>Thank you for subscribing to our newsletter.</p>
+                <button class="btn btn-warning" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" id="sign-modal-content">
+                <div class="modal-body p-0">
+
+                    <div class="form-container">
+                        <p class="title">Sign up</p>
+
+                        <form class="form">
+                            <div class="input-group">
+                                <label for="username">Username</label>
+                                <input type="text" name="username" id="username" placeholder="">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="password">Password</label>
+                                <input type="password" name="password" id="password" placeholder="">
+                                <div class="forgot">
+                                    <a href="#">Forgot Password ?</a>
+                                </div>
+                            </div>
+
+                            <button class="sign">Sign in</button>
+                        </form>
+
+                        <div class="social-message">
+                            <div class="line"></div>
+                            <p class="message">Login with social accounts</p>
+                            <div class="line"></div>
+                        </div>
+
+                        <div class="social-icons">
+                            <button aria-label="Log in with Google" class="icon">
+                                <svg viewBox="0 0 32 32">
+                                    <path
+                                        d="M16.318 13.714v5.484h9.078c-0.37 2.354-2.745 6.901-9.078 6.901-5.458 0-9.917-4.521-9.917-10.099s4.458-10.099 9.917-10.099c3.109 0 5.193 1.318 6.38 2.464l4.339-4.182c-2.786-2.599-6.396-4.182-10.719-4.182-8.844 0-16 7.151-16 16s7.156 16 16 16c9.234 0 15.365-6.49 15.365-15.635 0-1.052-0.115-1.854-0.255-2.651z">
+                                    </path>
+                                </svg>
+                            </button>
+
+                            <button aria-label="Log in with Twitter" class="icon">
+                                <svg viewBox="0 0 32 32">
+                                    <path
+                                        d="M31.937 6.093c-1.177 0.516-2.437 0.871-3.765 1.032 1.355-0.813 2.391-2.099 2.885-3.631-1.271 0.74-2.677 1.276-4.172 1.579-1.192-1.276-2.896-2.079-4.787-2.079-3.625 0-6.563 2.937-6.563 6.557 0 0.521 0.063 1.021 0.172 1.495-5.453-0.255-10.287-2.875-13.52-6.833-0.568 0.964-0.891 2.084-0.891 3.303 0 2.281 1.161 4.281 2.916 5.457-1.073-0.031-2.083-0.328-2.968-0.817v0.079c0 3.181 2.26 5.833 5.26 6.437-0.547 0.145-1.131 0.229-1.724 0.229-0.421 0-0.823-0.041-1.224-0.115 0.844 2.604 3.26 4.5 6.14 4.557-2.239 1.755-5.077 2.801-8.135 2.801-0.521 0-1.041-0.025-1.563-0.088 2.917 1.86 6.36 2.948 10.079 2.948 12.067 0 18.661-9.995 18.661-18.651 0-0.276 0-0.557-0.021-0.839 1.287-0.917 2.401-2.079 3.281-3.396z">
+                                    </path>
+                                </svg>
+                            </button>
+
+                            <button aria-label="Log in with GitHub" class="icon">
+                                <svg viewBox="0 0 32 32">
+                                    <path
+                                        d="M16 0.396c-8.839 0-16 7.167-16 16 0 7.073 4.584 13.068 10.937 15.183 0.803 0.151 1.093-0.344 1.093-0.772 0-0.38-0.009-1.385-0.015-2.719-4.453 0.964-5.391-2.151-5.391-2.151-0.729-1.844-1.781-2.339-1.781-2.339-1.448-0.989 0.115-0.968 0.115-0.968 1.604 0.109 2.448 1.645 2.448 1.645 1.427 2.448 3.744 1.74 4.661 1.328 0.14-1.031 0.557-1.74 1.011-2.135-3.552-0.401-7.287-1.776-7.287-7.907 0-1.751 0.62-3.177 1.645-4.297-0.177-0.401-0.719-2.031 0.141-4.235 0 0 1.339-0.427 4.4 1.641 1.281-0.355 2.641-0.532 4-0.541 1.36 0.009 2.719 0.187 4 0.541 3.043-2.068 4.381-1.641 4.381-1.641 0.859 2.204 0.317 3.833 0.161 4.235 1.015 1.12 1.635 2.547 1.635 4.297 0 6.145-3.74 7.5-7.296 7.891 0.556 0.479 1.077 1.464 1.077 2.959 0 2.14-0.020 3.864-0.020 4.385 0 0.416 0.28 0.916 1.104 0.755 6.4-2.093 10.979-8.093 10.979-15.156 0-8.833-7.161-16-16-16z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <p class="signup">Don't have an account?
+                            <a href="#">Sign up</a>
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 class="mb-0" id="you-cart">ADD Cart</h3>
+            <button class="btn-close btn-close-white" id="closeCart"></button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="text-center p-4" id="emptyCartMessage">
+                <i class="bi bi-cart-x fs-1 text-muted mb-3"></i>
+                <p class="text-muted">Your cart is empty</p>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">Rs. 0.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Delivery Charges</span>
+                <span id="delivery">Rs. 50.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Tax (15%)</span>
+                <span id="tax">Rs. 0.00</span>
+            </div>
+            <div class="summary-row grand-total">
+                <span>Grand Total</span>
+                <span id="grandTotal">Rs. 0.00</span>
+            </div>
+
+            <button class="btn btn-primary-custom w-100 mt-4" id="checkoutBtn">
+                <i class="bi bi-credit-card me-2"></i>Checkout
+            </button>
+        </div>
+    </div>
+
+
+
+    <footer class="bg-dark text-warning pt-5 pb-3 mt-5 ps-5" id="footer">
+        <div class="container-footer">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6" id="footer-logo">
+                    <h4 class="fw-bold text-uppercase mb-3">SHALE PIZAASS</h4>
+                    <p class="small">
+                        Pakistani pizza restaurant that focuses on creating a sensory pizza <br>
+                         experience with a variety of
+                        flavors,
+                        sides, and desserts
+                    </p>
+                    <div class="d-flex mt-3 ">
+                        <a href="https://www.facebook.com/" class="text-light me-3 "><i
+                                class="bi bi-facebook fs-2"></i></a>
+                        <a href="https://x.com/i/flow/login?lang=en" class="text-light me-3"><i
+                                class="bi bi-twitter fs-2"></i></a>
+                        <a href="https://www.instagram.com/" class="text-light me-3"><i
+                                class="bi bi-instagram fs-2"></i></a>
+                        <a href="https://www.youtube.com/" class="text-light"><i class="bi bi-youtube fs-2"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-semibold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#home" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="#menu" class="text-light text-decoration-none">Menu</a></li>
+                        <li><a href="#franchise" class="text-light text-decoration-none">Franchise Info</a></li>
+                        <li><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-semibold mb-3">Support</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Customer Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-semibold mb-3">Newsletter</h5>
+                    <p class="small">Subscribe to get the latest travel deals and updates.</p>
+                    <form class="d-flex">
+                        <input type="email" id="subscribeEmail" class="form-control form-control-sm me-2"
+                            placeholder="Enter email" required>
+                        <button class="btn btn-warning btn-sm" type="button" id="subscribeBtn">
+                            <i class="bi bi-send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <hr class="border-secondary mt-5">
+            <div class="text-center small">
+                Copyright &copy;2025, Designed &amp; Developed By <strong> SHALE Pizzas</strong> All Right Reserved
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
